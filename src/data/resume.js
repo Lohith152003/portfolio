@@ -8,6 +8,7 @@ export const PROFILE = {
   roleLines: ['Software', 'Developer'],
   location: 'Shivamogga, Karnataka, India',
   email: 'abhilohith74@gmail.com',
+  githubUrl: 'https://github.com/Lohith152003',
   resumeUrl: './resume.html',
   quote: {
     prefix: 'Building software with ',
