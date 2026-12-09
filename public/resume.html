@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lohith MB — Resume</title>
+  <style>
+    :root {
+      --bg: #07080c;
+      --panel: #11141b;
+      --text: #f4f4f2;
+      --dim: #9a9ca3;
+      --blue: #84afe5;
+      --border: rgba(244, 244, 242, 0.14);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+    .sheet {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 48px 52px;
+      border-radius: 12px;
+    }
+    .top-actions {
+      max-width: 820px;
+      margin: 0 auto 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--panel);
+      text-decoration: none;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .btn-primary {
+      background: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
+      font-weight: 600;
+    }
+    header {
+      text-align: center;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+    h1 {
+      font-size: 28px;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--dim);
+    }
+    .meta a {
+      color: var(--blue);
+      text-decoration: none;
+    }
+    section { margin-bottom: 24px; }
+    h2 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--blue);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+      margin-bottom: 12px;
+    }
+    p, li { font-size: 14.5px; color: var(--text); }
+    .muted { color: var(--dim); }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .entry { margin-bottom: 14px; }
+    .entry-title { font-weight: 600; font-size: 15px; }
+    .entry-sub { font-size: 13.5px; color: var(--dim); font-style: italic; margin: 2px 0 6px; }
+    ul { padding-left: 20px; margin-top: 6px; }
+    li { margin-bottom: 4px; }
+    .skills-list p { margin-bottom: 6px; }
+    .skills-list strong { color: var(--text); }
+    @media print {
+      body { background: #fff; color: #111; padding: 0; }
+      .top-actions { display: none; }
+      .sheet { background: #fff; border: none; padding: 12px; }
+      h2 { color: #2f66b8; border-color: #ccc; }
+      p, li, .skills-list strong { color: #111; }
+      .meta, .muted, .entry-sub { color: #444; }
+    }
+    @media (max-width: 640px) {
+      .sheet { padding: 28px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-actions">
+    <a class="btn" href="./">&larr; Back to Portfolio</a>
+    <button class="btn btn-primary" onclick="window.print()">Print / Save PDF</button>
+  </div>
+
+  <main class="sheet">
+    <header>
+      <h1>LOHITH MB</h1>
+      <p class="meta">
+        Shivamogga, Karnataka, India &mdash;
+        <a href="mailto:abhilohith74@gmail.com">abhilohith74@gmail.com</a>
+      </p>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>
+        Motivated Computer Science graduate with a strong foundation in object-oriented programming,
+        data structures, and software development principles. Hands-on experience in academic projects
+        involving Java, C, SQL, and web technologies. Quick learner with good problem-solving skills,
+        seeking an entry-level software development role to contribute to organizational growth.
+      </p>
+    </section>
+
+    <section class="skills-list">
+      <h2>Technical Skills</h2>
+      <p><strong>Languages:</strong> Python, JavaScript, SQL, HTML5, CSS</p>
+      <p><strong>Core Concepts:</strong> Object-Oriented Programming, Data Structures and Algorithms</p>
+      <p><strong>Machine Learning:</strong> Data Preprocessing, Linear Regression, Logistic Regression, Decision Tree, KNN</p>
+      <p><strong>Tools:</strong> Git, GitHub, Power BI, Tableau</p>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+      <div class="entry">
+        <div class="row">
+          <span class="entry-title">Web Technology Intern &mdash; Seventh Sense Talent Solutions</span>
+          <span class="muted">June 2024 &ndash; July 2024</span>
+        </div>
+        <p class="entry-sub">Karnataka, India</p>
+        <ul>
+          <li>Completed an 80-hour internship in Web Technology, gaining hands-on experience in building and structuring web pages using HTML, CSS, and basic JavaScript.</li>
+          <li>Developed responsive and user-friendly web interfaces while understanding frontend development fundamentals and web design principles.</li>
+          <li>Applied theoretical knowledge to practical tasks, improving problem-solving skills, code organization, and understanding of real-world web development workflows.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="entry">
+        <div class="entry-title">Online Security Guard Hiring System</div>
+        <p class="entry-sub">HTML, CSS, JavaScript, and MySQL to build the system, improving understanding of database design, CRUD operations, and web application workflows</p>
+        <ul>
+          <li>Designed and developed an online system to simplify and automate the security guard hiring process.</li>
+          <li>Implemented functionalities including user registration, guard profile management, and job request handling.</li>
+          <li>Improved understanding of system design, database interaction, and real-world application workflow through project development.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-title">Automotive Price Prediction System</div>
+        <p class="entry-sub">Python (for machine learning and prediction), along with HTML, CSS, and JavaScript for the user interface.</p>
+        <ul>
+          <li>Applies machine learning algorithms to analyze automobile data and predict vehicle prices accurately.</li>
+          <li>Involves data preprocessing, feature engineering, and model evaluation on real-world datasets.</li>
+          <li>Supports data-driven decision-making for buyers, sellers, and automotive businesses.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="row">
+          <span class="entry-title">MCA</span>
+          <span class="muted">Pursuing</span>
+        </div>
+        <p class="muted">Jawaharlal Nehru New College of Engineering</p>
+      </div>
+      <div class="entry">
+        <div class="row">
+          <span class="entry-title">BSc in Computer Science</span>
+          <span class="muted">2021 &ndash; 2024</span>
+        </div>
+        <p class="muted">PES Institute of Advanced Management Studies &middot; CGPA: 7.5 / 10.0</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

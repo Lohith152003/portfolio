@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lohith MB — Software Developer</title>
+  <meta name="description" content="Portfolio of Lohith MB — Computer Science graduate and MCA candidate building clean web systems, SQL databases, and Python machine learning applications." />
+  <meta name="author" content="Lohith MB" />
+  <meta name="theme-color" content="#07080c" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307080c'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%2384afe5'/%3E%3C/svg%3E" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Lohith MB — Software Developer" />
+  <meta property="og:description" content="Interactive scroll-driven portfolio of Lohith MB: Web engineering, MySQL architectures, Python ML, and Computer Science foundations." />
+  <meta property="og:image" content="./og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Lohith MB — Software Developer" />
+  <meta name="twitter:description" content="Software Developer portfolio — Web engineering, Python ML, and CS foundations." />
+  <meta name="twitter:image" content="./og-image.png" />
+</head>
+<body>
+  <!-- Fixed Navigation Bar -->
+  <header class="topbar" id="topbar" aria-label="Primary navigation">
+    <a href="#hero" class="wordmark" data-jump="hero">
+      lohith<span class="wordmark-dot" aria-hidden="true"></span>
+    </a>
+    <nav class="topnav" aria-label="Sections">
+      <button type="button" class="nav-link" data-jump="about">About</button>
+      <button type="button" class="nav-link" data-jump="work">Work</button>
+      <button type="button" class="nav-link" data-jump="projects">Projects</button>
+      <button type="button" class="nav-link" data-jump="skills">Skills</button>
+      <button type="button" class="nav-link" data-jump="journey">Journey</button>
+      <button type="button" class="nav-link" data-jump="contact">Contact</button>
+    </nav>
+    <a class="resume-link" href="./resume.html" target="_blank" rel="noopener">
+      Resume <span aria-hidden="true">&#8599;</span>
+    </a>
+  </header>
+
+  <main id="smooth-wrapper">
+    <!-- 1. HERO (100vh, black) -->
+    <section id="hero" class="sec sec-hero" data-theme="dark">
+      <div class="hero-ring-wrap" aria-hidden="true">
+        <canvas id="hero-ring-canvas"></canvas>
+      </div>
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="hero-portrait-wrap">
+        <picture>
+          <source media="(max-width: 768px)" srcset="./media/portrait-mobile.webp" type="image/webp" />
+          <img
+            src="./media/portrait.webp"
+            alt="Portrait of Lohith MB in a navy blazer"
+            class="hero-portrait"
+            width="768"
+            height="1024"
+            decoding="async"
+            fetchpriority="high"
+          />
+        </picture>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-left">
+          <p class="mono-kicker hero-greet">Hi, I&rsquo;m Lohith</p>
+          <h1 class="hero-title">
+            <span class="line-mask"><span class="line-inner">Software</span></span>
+            <span class="line-mask"><span class="line-inner">Developer</span></span>
+          </h1>
+          <button type="button" class="pill-btn hero-cta" id="hero-cta">
+            <span class="pill-icon" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                <path d="M2.5 7H11.5M11.5 7L7.5 3M11.5 7L7.5 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="pill-serif">See my work</span>
+          </button>
+        </div>
+
+        <div class="hero-right">
+          <blockquote class="hero-quote">
+            Building software with <span class="q-bright">clean fundamentals</span> and <span class="q-bright">measurable craft</span>.
+          </blockquote>
+          <p class="signature hero-sig">Lohith MB</p>
+        </div>
+      </div>
+      <div class="sink-shade" aria-hidden="true"></div>
+    </section>
+
+    <!-- 2. WHY ME, THE DOOR -> ABOUT -> EXIT -->
+    <section id="why-door" class="sec sec-why-door" data-theme="blue">
+      <!-- 26vh curved SVG arc top edge -->
+      <div class="curve-rise" aria-hidden="true">
+        <svg viewBox="0 0 1440 260" preserveAspectRatio="none">
+          <path d="M0,260 Q720,-40 1440,260 L1440,260 L0,260 Z" fill="#84afe5"/>
+        </svg>
+      </div>
+
+      <div class="door-stage" id="door-stage">
+        <!-- Faint 4-column grid + huge outlined WHY -->
+        <div class="why-grid" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="why-ghost" aria-hidden="true">WHY</div>
+
+        <!-- 4 Counters around the arch with thin SVG connector lines -->
+        <svg class="door-connectors" viewBox="0 0 1000 700" preserveAspectRatio="none" aria-hidden="true">
+          <line class="conn-line conn-tl" x1="210" y1="150" x2="380" y2="235" />
+          <line class="conn-line conn-tr" x1="790" y1="150" x2="620" y2="235" />
+          <line class="conn-line conn-bl" x1="210" y1="530" x2="365" y2="475" />
+          <line class="conn-line conn-br" x1="790" y1="530" x2="635" y2="475" />
+        </svg>
+
+        <div class="door-counters" id="door-counters"></div>
+
+        <!-- Arch Portal + 3D Door Leaves + About Inside -->
+        <div class="door-perspective">
+          <div class="arch-portal" id="arch-portal">
+            <!-- About section revealed INSIDE the opened doorway -->
+            <div class="about-inside" id="about-inside">
+              <div class="about-grid">
+                <figure class="about-portrait-col">
+                  <div class="about-arch-frame">
+                    <img
+                      src="./media/portrait.webp"
+                      alt="Lohith MB"
+                      loading="lazy"
+                      decoding="async"
+                      width="768"
+                      height="1024"
+                    />
+                  </div>
+                  <figcaption class="mono-caption">SHIVAMOGGA, INDIA &middot; MCA PURSUING</figcaption>
+                </figure>
+
+                <div class="about-text-col">
+                  <div class="sec-label sec-label-dark">
+                    <span class="label-dot"></span>
+                    <span class="label-text">About me</span>
+                    <span class="label-line"></span>
+                  </div>
+                  <h2 class="about-statement">
+                    A computer science builder focused on <em class="blue-deep-italic">thoughtful software and data-driven systems</em>.
+                  </h2>
+                  <p class="about-body" id="about-body"></p>
+                  <dl class="about-facts" id="about-facts"></dl>
+                </div>
+              </div>
+            </div>
+
+            <!-- Two 3D swinging door leaves -->
+            <div class="door-leaves" id="door-leaves">
+              <div class="door-leaf door-leaf-left" id="door-leaf-left">
+                <div class="door-leaf-face"></div>
+              </div>
+              <div class="door-leaf door-leaf-right" id="door-leaf-right">
+                <div class="door-leaf-face"></div>
+              </div>
+              <div class="door-inner-copy" id="door-inner-copy">
+                <span class="mono-kicker door-kicker">Why me</span>
+                <h2 class="door-title">Code that earns real results</h2>
+                <p class="door-sentence">
+                  Computer science graduate combining core engineering fundamentals with practical web and machine learning systems.
+                </p>
+                <span class="signature door-sig">Lohith MB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="mono-caption door-hint" id="door-hint">Scroll to open the door</p>
+        <div class="door-dark-fade" id="door-dark-fade" aria-hidden="true"></div>
+      </div>
+      <div class="sink-shade" aria-hidden="true"></div>
+    </section>
+
+    <!-- 3. WORK, THE STUDIO (black, pinned) -->
+    <section id="work" class="sec sec-work" data-theme="dark">
+      <div class="curve-rise" aria-hidden="true">
+        <svg viewBox="0 0 1440 260" preserveAspectRatio="none">
+          <path d="M0,260 Q720,-40 1440,260 L1440,260 L0,260 Z" fill="#07080c"/>
+        </svg>
+      </div>
+
+      <div class="work-stage" id="work-stage">
+        <div class="work-glow" aria-hidden="true"></div>
+        <div class="work-floor" aria-hidden="true"></div>
+
+        <div class="work-header">
+          <div class="work-header-left">
+            <div class="sec-label">
+              <span class="label-dot"></span>
+              <span class="label-text">Selected work</span>
+              <span class="label-line"></span>
+            </div>
+            <p class="mono-caption work-screening">Now screening</p>
+          </div>
+          <div class="work-counter" id="work-counter">01 / 08</div>
+        </div>
+
+        <div class="work-reel-viewport">
+          <div class="work-reel-track" id="work-reel-track"></div>
+        </div>
+
+        <div class="work-footer">
+          <div class="work-meta">
+            <span class="mono-kicker work-kind" id="work-kind">FULL-STACK WEB APP</span>
+            <h2 class="work-title" id="work-title">Guard Hiring Portal</h2>
+            <p class="work-desc" id="work-desc">User registration, guard profile management, and hiring request workflows.</p>
+          </div>
+          <button type="button" class="watch-btn" id="work-watch-btn">
+            Watch full screen <span aria-hidden="true">&#8599;</span>
+          </button>
+        </div>
+      </div>
+      <div class="sink-shade" aria-hidden="true"></div>
+    </section>
+
+    <!-- 4. CORE PROJECTS (black, pinned) -->
+    <section id="projects" class="sec sec-projects" data-theme="dark">
+      <div class="curve-rise" aria-hidden="true">
+        <svg viewBox="0 0 1440 260" preserveAspectRatio="none">
+          <path d="M0,260 Q720,-40 1440,260 L1440,260 L0,260 Z" fill="#07080c"/>
+        </svg>
+      </div>
+
+      <div class="projects-stage" id="projects-stage">
+        <div class="projects-topbar">
+          <div class="sec-label">
+            <span class="label-dot"></span>
+            <span class="label-text">Core projects</span>
+            <span class="label-line"></span>
+          </div>
+          <div class="projects-counter" id="projects-counter">01 / 02</div>
+        </div>
+
+        <div class="projects-arena" id="projects-arena"></div>
+
+        <div class="projects-tabs" id="projects-tabs" role="tablist" aria-label="Core projects"></div>
+      </div>
+      <div class="sink-shade" aria-hidden="true"></div>
+    </section>
+
+    <!-- 5. SKILLS (white, pinned) -->
+    <section id="skills" class="sec sec-skills" data-theme="light">
+      <div class="curve-rise" aria-hidden="true">
+        <svg viewBox="0 0 1440 260" preserveAspectRatio="none">
+          <path d="M0,260 Q720,-40 1440,260 L1440,260 L0,260 Z" fill="#ffffff"/>
+        </svg>
+      </div>
+
+      <div class="skills-stage" id="skills-stage">
+        <div class="skills-header">
+          <div class="sec-label sec-label-dark">
+            <span class="label-dot"></span>
+            <span class="label-text">Skills</span>
+            <span class="label-line"></span>
+          </div>
+          <div class="skills-headline-row">
+            <h2 class="skills-title">The stack, <em class="blue-deep-italic">in your hands</em></h2>
+            <div class="skills-legend-wrap">
+              <div class="skills-legend">
+                <span class="legend-item"><i class="swatch swatch-black"></i>Languages &amp; DB</span>
+                <span class="legend-item"><i class="swatch swatch-blue"></i>Core &amp; ML</span>
+                <span class="legend-item"><i class="swatch swatch-white"></i>Tools &amp; BI</span>
+              </div>
+              <p class="mono-caption skills-hint">Push them around, or pick one up</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-arena" id="skills-arena" aria-label="Interactive physics skill spheres"></div>
+      </div>
+      <div class="sink-shade" aria-hidden="true"></div>
+    </section>
+
+    <!-- 6. JOURNEY (blazer blue, pinned) -->
+    <section id="journey" class="sec sec-journey" data-theme="blue">
+      <div class="curve-rise" aria-hidden="true">
+        <svg viewBox="0 0 1440 260" preserveAspectRatio="none">
+          <path d="M0,260 Q720,-40 1440,260 L1440,260 L0,260 Z" fill="#84afe5"/>
+        </svg>
+      </div>
+
+      <div class="journey-stage" id="journey-stage">
+        <div class="journey-header">
+          <div class="sec-label sec-label-dark">
+            <span class="label-dot label-dot-dark"></span>
+            <span class="label-text">Journey</span>
+            <span class="label-line label-line-dark"></span>
+          </div>
+          <h2 class="journey-title">Education and <em class="white-italic">experience</em></h2>
+        </div>
+
+        <div class="journey-grid">
+          <div class="dial-wrap">
+            <svg class="journey-dial" id="journey-dial" viewBox="0 0 440 440" aria-hidden="true">
+              <circle class="dial-track" cx="220" cy="220" r="172" />
+              <circle class="dial-arc" id="dial-arc" cx="220" cy="220" r="172" />
+              <g id="dial-ticks"></g>
+              <g id="dial-labels"></g>
+              <g class="dial-hand" id="dial-hand">
+                <line x1="220" y1="220" x2="220" y2="62" stroke="#07080c" stroke-width="3" stroke-linecap="round" />
+                <circle cx="220" cy="220" r="8" fill="#07080c" />
+              </g>
+            </svg>
+            <div class="dial-center-year" id="dial-center-year">2021</div>
+          </div>
+
+          <div class="journey-copy" id="journey-copy"></div>
+        </div>
+      </div>
+      <div class="sink-shade" aria-hidden="true"></div>
+    </section>
+
+    <!-- 7. RECOGNITION (black, pinned) -->
+    <section id="recognition" class="sec sec-recognition" data-theme="dark">
+      <div class="curve-rise" aria-hidden="true">
+        <svg viewBox="0 0 1440 260" preserveAspectRatio="none">
+          <path d="M0,260 Q720,-40 1440,260 L1440,260 L0,260 Z" fill="#07080c"/>
+        </svg>
+      </div>
+
+      <div class="recognition-stage" id="recognition-stage">
+        <div class="recognition-header">
+          <div class="sec-label">
+            <span class="label-dot"></span>
+            <span class="label-text">Recognition</span>
+            <span class="label-line"></span>
+          </div>
+          <h2 class="recognition-title">The numbers, <em class="blue-italic">and the paper</em></h2>
+        </div>
+
+        <div class="recognition-grid">
+          <div class="rec-left">
+            <div class="rec-metric-mask">
+              <div class="rec-big-num" id="rec-big-num">7.5</div>
+            </div>
+            <h3 class="rec-caption" id="rec-caption">BSc Computer Science CGPA</h3>
+            <p class="mono-caption rec-sub" id="rec-sub">PES Institute of Advanced Management Studies &middot; Scale of 10.0</p>
+            <div class="rec-bar-track">
+              <div class="rec-bar-fill" id="rec-bar-fill"></div>
+            </div>
+            <p class="mono-caption rec-counter" id="rec-counter">01 / 04 &bull; Verified Milestones</p>
+          </div>
+
+          <div class="rec-right">
+            <div class="register-head">
+              <span class="mono-caption">Documented Credentials</span>
+              <span class="mono-caption register-count" id="register-count">1 / 4</span>
+            </div>
+            <ol class="register-list" id="register-list"></ol>
+          </div>
+        </div>
+      </div>
+      <div class="sink-shade" aria-hidden="true"></div>
+    </section>
+
+    <!-- 8. CONTACT (black) -->
+    <section id="contact" class="sec sec-contact" data-theme="dark">
+      <div class="curve-rise" aria-hidden="true">
+        <svg viewBox="0 0 1440 260" preserveAspectRatio="none">
+          <path d="M0,260 Q720,-40 1440,260 L1440,260 L0,260 Z" fill="#07080c"/>
+        </svg>
+      </div>
+
+      <div class="contact-stage">
+        <div class="contact-center">
+          <div class="sec-label sec-label-center">
+            <span class="label-dot"></span>
+            <span class="label-text">Contact</span>
+            <span class="label-line"></span>
+          </div>
+
+          <h2 class="contact-headline">
+            Have an idea? Let&rsquo;s build it <em class="blue-italic">calmly.</em>
+          </h2>
+
+          <button type="button" class="email-pill" id="email-copy-btn" aria-label="Copy email address abhilohith74@gmail.com">
+            <span class="email-text">abhilohith74@gmail.com</span>
+            <span class="email-copy-tag mono-caption">Copy</span>
+          </button>
+
+          <div class="contact-links">
+            <a class="mono-link" href="./resume.html" target="_blank" rel="noopener">Resume &#8250;</a>
+          </div>
+
+          <p class="signature contact-sig">Lohith MB</p>
+        </div>
+
+        <footer class="site-footer">
+          <span>&copy; <span id="footer-year">2026</span> Lohith MB</span>
+          <span class="footer-time">Shivamogga, IN &middot; <time id="local-time">--:--:-- IST</time></span>
+          <button type="button" class="back-top" id="back-top">Back to top &uarr;</button>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full-screen Video Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-bar">
+        <div>
+          <span class="mono-caption lightbox-kind" id="lightbox-kind"></span>
+          <h3 class="lightbox-title" id="lightbox-title"></h3>
+        </div>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close video player">&times;</button>
+      </div>
+      <video id="lightbox-video" controls playsinline loop muted preload="metadata"></video>
+    </div>
+  </div>
+
+  <!-- Clipboard Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite">Email copied to clipboard</div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
